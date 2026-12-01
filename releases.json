@@ -1,11 +1,11 @@
 {
   "artcraft-launcher": {
     "hashes": {
-      "aarch64-linux": "sha256-FWNWUxUwpT375Em25xLRYbrdtZDxVkE8IHO8XsjR9Dg=",
-      "macos-dmg": "sha256-GGhf0BM70PMTwDoMyiyVLZrgnIysL8b6gIx6dMRrhnU=",
-      "x86_64-linux": "sha256-oOXwTL7yFlsyDEsclai0gqP2gc+zSCNK/9OjVfx6Hkw="
+      "aarch64-linux": "sha256-9W8l/+jq5L25a7bPL/inYt+ugp35A+UqFslc8O5hZOY=",
+      "macos-dmg": "sha256-bgxQBY6m7opNKm7AQVlYKQ4RY2/LczyKvyXMdePNjxs=",
+      "x86_64-linux": "sha256-/ZOhreK5Ofqyp1ObXsgXT8Rsj3BJDApZPE03vb08qaY="
     },
-    "version": "0.20.5"
+    "version": "0.20.7"
   },
   "cadcraft": {
     "hashes": {
@@ -45,12 +45,12 @@
   },
   "figcraft": {
     "hashes": {
-      "aarch64-linux": "sha256-sn3uEL5dtQ3vA97jvkcLwvnOUIvhaQ51tHZTVNK4nIg=",
-      "macos-cli-zip": "sha256-h++8ozTgkl/OMo7eFZ+u8t94GyoWfVc4iARBJ7/UsN4=",
-      "macos-dmg": "sha256-3nvCL7NjxXo1CSf1ygCb1ESxmZO96yhjtWTpnz+64jA=",
-      "x86_64-linux": "sha256-gnbSrFXG939686QRqbAEFdP+sLWWB6VFIzETQOZT/Bk="
+      "aarch64-linux": "sha256-crwzPGK/1TmX6CpObOAbvDCVSbJMPaI0X0jmlg6qwug=",
+      "macos-cli-zip": "sha256-Q1ooKZTLzbNdbfv51S4wP857OrR+0huHWXI3BNGlRuc=",
+      "macos-dmg": "sha256-QjEOZlPtQxJKFnpWbkOgg3iXV58AgnYyPtpiq0pRRI4=",
+      "x86_64-linux": "sha256-/WQOezr4GlqGYcgI81POTwkC0uBa8RH2Gvno1gNDO2A="
     },
-    "version": "0.18.1"
+    "version": "0.19.0"
   },
   "filmcraft": {
     "hashes": {
@@ -81,12 +81,12 @@
   },
   "pdfcraft": {
     "hashes": {
-      "aarch64-linux": "sha256-zhN3JlUBWOIsiHy49xAB47KdF0Gup0kuDw/0kFTi/gM=",
-      "macos-cli-zip": "sha256-2biogHCJXm1czzzFPR3jU2IrYL2K+ZPhw5WbS+HK8No=",
-      "macos-dmg": "sha256-rUXKUqeTx82huuGstnV7XuEvB7+uwizkNE5eVGA0BjQ=",
-      "x86_64-linux": "sha256-qJk/nuluh6zOz5CvQib/YKhLnheHrp/Y+kj/4Tlrw14="
+      "aarch64-linux": "sha256-6LbEj+nSZR21qjF9cykgZ7TwXuxOImF3PoFOLKWTq+Y=",
+      "macos-cli-zip": "sha256-HlICl81J3X8FD/2nzgE+6GJ73ISas09tNEdSSwdy4z4=",
+      "macos-dmg": "sha256-6EwBd5akz9SLSmOSziD+GHQrjMuXicc8q/VtUNT8q54=",
+      "x86_64-linux": "sha256-Tt49vJZct8elE5KoOM7wVR8XN7HYpLkY5tG72IN05Lw="
     },
-    "version": "0.22.0"
+    "version": "0.23.0"
   },
   "photocraft": {
     "hashes": {
@@ -108,12 +108,12 @@
   },
   "vectorcraft": {
     "hashes": {
-      "aarch64-linux": "sha256-S5c1SJeJ0zbBykNEaJ60odSj8Lbo23+MBlnCTRBlNFU=",
-      "macos-cli-zip": "sha256-fwyCYeXIMdloHkgnL5unO/hwLb9s64T5gXfHwAf63fI=",
-      "macos-dmg": "sha256-je5ZlrDZX8CovIudlcrCSDSmI8sIA2oM6ou2wOl0yq0=",
-      "x86_64-linux": "sha256-oJBRQlL94UVJWsb8Zdb/ExHWmJmOV7pDTV0IlsPR+/o="
+      "aarch64-linux": "sha256-GPXWUz+hQbwY66abcAWpym41NeFPFEab1CcTF9GBQAA=",
+      "macos-cli-zip": "sha256-ZK/H3JWxAZV8ohsUR93Gv3OqCdACYKwgmdzYGNgsyww=",
+      "macos-dmg": "sha256-H24eCp+4lMdlOs6x6dhKyc0xtG/PTRxvf04QsgPH0Ts=",
+      "x86_64-linux": "sha256-y2SHE4Kak7ogUhEGA9npbx9hBBw54hxVXjwYtg7+LfQ="
     },
-    "version": "0.24.1"
+    "version": "0.25.1"
   },
   "wordcraft": {
     "hashes": {
