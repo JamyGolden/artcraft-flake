@@ -108,12 +108,12 @@
   },
   "vectorcraft": {
     "hashes": {
-      "aarch64-linux": "sha256-GPXWUz+hQbwY66abcAWpym41NeFPFEab1CcTF9GBQAA=",
-      "macos-cli-zip": "sha256-ZK/H3JWxAZV8ohsUR93Gv3OqCdACYKwgmdzYGNgsyww=",
-      "macos-dmg": "sha256-H24eCp+4lMdlOs6x6dhKyc0xtG/PTRxvf04QsgPH0Ts=",
-      "x86_64-linux": "sha256-y2SHE4Kak7ogUhEGA9npbx9hBBw54hxVXjwYtg7+LfQ="
+      "aarch64-linux": "sha256-Kr2y6WiEs6D/IXFqZSVEuV4rFO9t/4tucmtHWsP7PCo=",
+      "macos-cli-zip": "sha256-iWH/G3T+UIzRFahg5I0WlxZ+6447jmbkd8N9CYN6Vgc=",
+      "macos-dmg": "sha256-sZ8U1KYbkw8jXe5/UZ5z0O/UdqJhGDaR5Yr9/54fIiE=",
+      "x86_64-linux": "sha256-QdYHl5vb4BL4zWAeojdiEjAmpNsO1EcarugtEUYzEDc="
     },
-    "version": "0.25.1"
+    "version": "0.25.2"
   },
   "wordcraft": {
     "hashes": {
