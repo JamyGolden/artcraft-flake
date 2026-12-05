@@ -117,11 +117,11 @@
   },
   "wordcraft": {
     "hashes": {
-      "aarch64-linux": "sha256-Y9iy4CDSQQALVls4bNBbuiLQuXxIS18RwJzGMeUXSco=",
-      "macos-cli-zip": "sha256-8Ajbfh3T+BpPm6ZdNDWO1NqOMOv5GRJYvvP3vizDLFM=",
-      "macos-dmg": "sha256-3xPKv2O7JZEEXr9ngsF0QOfs7pVWVQ1t0q/+zZg4JbI=",
-      "x86_64-linux": "sha256-7I2MwrkgSsA9E4DOyRDe/fLohQ2T6bh9YYTq/vYZaLQ="
+      "aarch64-linux": "sha256-iBQ6gf+xkM94ha0Uy0QeBtm8dJwg9nPMARleV4I5FoM=",
+      "macos-cli-zip": "sha256-k5vLRLoVMIYudy43M9mZcyBgeK3ROzY7nbDU98nQL20=",
+      "macos-dmg": "sha256-dynGoui83ZWRk/StMeVIm5juwYNZllGNEy+oNDb4bQ8=",
+      "x86_64-linux": "sha256-NG7zlE8jh4Ovuv9etPSM2hoBokKVBbO0EEpbQO64z7I="
     },
-    "version": "0.19.1"
+    "version": "0.20.1"
   }
 }
