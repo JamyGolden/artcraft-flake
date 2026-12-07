@@ -45,12 +45,12 @@
   },
   "figcraft": {
     "hashes": {
-      "aarch64-linux": "sha256-crwzPGK/1TmX6CpObOAbvDCVSbJMPaI0X0jmlg6qwug=",
-      "macos-cli-zip": "sha256-Q1ooKZTLzbNdbfv51S4wP857OrR+0huHWXI3BNGlRuc=",
-      "macos-dmg": "sha256-QjEOZlPtQxJKFnpWbkOgg3iXV58AgnYyPtpiq0pRRI4=",
-      "x86_64-linux": "sha256-/WQOezr4GlqGYcgI81POTwkC0uBa8RH2Gvno1gNDO2A="
+      "aarch64-linux": "sha256-wU2gKCK0mXdv5vfaI6LJCMpgN2IthvN+TiWj4xbWePo=",
+      "macos-cli-zip": "sha256-GK+nzOjiRvfE4kPLGQ9CONbPKct05Jqend5K+tblib0=",
+      "macos-dmg": "sha256-hiJJw8axqBS9kB5tVydQKTJLhKoQF15O2bBA511ziH4=",
+      "x86_64-linux": "sha256-+UrJTUQV7VPYgHIH2cxFBhYv7H3VeAnEoZkERX8q+CY="
     },
-    "version": "0.19.0"
+    "version": "0.20.0"
   },
   "filmcraft": {
     "hashes": {
@@ -90,12 +90,12 @@
   },
   "photocraft": {
     "hashes": {
-      "aarch64-linux": "sha256-FppuFt7ypUCyiiBJLOCaQ0F7BPqdvFkenl1/gX/dVsk=",
-      "macos-cli-zip": "sha256-j3TrH4sGqGTg0DmLngPES4juE3agyHk5VgHlELjgDFo=",
-      "macos-dmg": "sha256-LIEqmc6osDPYLAOZBgVtTlplHfFDGbCBk7+O+/bP4jQ=",
-      "x86_64-linux": "sha256-yoz4NL1Akru+leqvFjz4N9Jq68gqmobVKZe84PRjur8="
+      "aarch64-linux": "sha256-7w22nHUq0khfOaz64YGo68cxV0KGd2TkzFS6w0/xG3c=",
+      "macos-cli-zip": "sha256-T++Nf3BIOKQCzyNrRurPhgvPInTGjccdnGtWkcrWlU8=",
+      "macos-dmg": "sha256-0jVlBt8VMswvUOb2csl8zMXNhKI9jIDaXLbghQKncYY=",
+      "x86_64-linux": "sha256-7E3Q1Rq76Jkhzupa935tFPF5nsusCB3zDQ60NnChJ2s="
     },
-    "version": "0.24.0"
+    "version": "0.24.2"
   },
   "soundcraft": {
     "hashes": {
