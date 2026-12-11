@@ -90,12 +90,12 @@
   },
   "photocraft": {
     "hashes": {
-      "aarch64-linux": "sha256-htK77ervmt86yRRZuvKgCLP+DIKknDdu9rjWWoN9zcs=",
-      "macos-cli-zip": "sha256-HZCWxD7fheKwOdxP76Iuvjji6C6rTpcT9+oeLUt+d1E=",
-      "macos-dmg": "sha256-MrkfIpg9afjnTqp8VUW7Xr1VaMu5rCT7EUt4drVMk+Y=",
-      "x86_64-linux": "sha256-/MrB2ksEp+hRsgWo2rPAt+X/htvqLZqU82H+7biMWXM="
+      "aarch64-linux": "sha256-MpCZze4gqLt5ONgOgM8dGcC3C+G6NZ1lOq61mLrUTn8=",
+      "macos-cli-zip": "sha256-VVDv7q5siZh0beZ4FqWtXTUKCsnbIEVvbadzgQ+/Uwo=",
+      "macos-dmg": "sha256-JzdKNISTMABZJzysS49i3cLXMrlGuQvsQoIOtvgPIRc=",
+      "x86_64-linux": "sha256-tP4llN8UgaPCQ0js+qsmEehZT3Vzc7cJdfWAJjWieFk="
     },
-    "version": "0.24.4"
+    "version": "0.24.6"
   },
   "soundcraft": {
     "hashes": {
