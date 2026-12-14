@@ -72,12 +72,12 @@
   },
   "lightcraft": {
     "hashes": {
-      "aarch64-linux": "sha256-Qahx8E8nTrBsIV+RrwHvyTtiRrA89432vVYX1zUlA2g=",
-      "macos-cli-zip": "sha256-6+j3+PjlUtlctGpcaYxIQeYChDCIK1ww8u/tAepNb7A=",
-      "macos-dmg": "sha256-KWWDqXcdXBRSXTKkP3AnVpkwOmkQd09J8U5NyvMajCQ=",
-      "x86_64-linux": "sha256-EDsxeAR752jSn4hhYwhgSjR0wwVXW9QvkiEDk58VJGw="
+      "aarch64-linux": "sha256-FqXwA/MgePHWJql5aJ3fA0bAnqL07jdyKNrFfR9vZdU=",
+      "macos-cli-zip": "sha256-v7xwiRMUofZIbSPB4vAmTTtrKUzQUxBBvkCX+tx2sLo=",
+      "macos-dmg": "sha256-ArPZG0zcQJz0I6BEOQbyde4mmT7icFJU8wPdKgAbXcE=",
+      "x86_64-linux": "sha256-Io4UjZj478Of92K1Jm1ErqZaMCd4AY+HG2F8XOAX8Ws="
     },
-    "version": "0.22.0"
+    "version": "0.23.0"
   },
   "pdfcraft": {
     "hashes": {
