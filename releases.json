@@ -9,12 +9,12 @@
   },
   "cadcraft": {
     "hashes": {
-      "aarch64-linux": "sha256-ML70FXUAQEg4OqoMQQCarcJBPcNK6BbSiCYtX7OlFfc=",
-      "macos-cli-zip": "sha256-GEGdlsw4TATBk5w14+c/0ZWPGVRAo21nAERpEi/0sgI=",
-      "macos-dmg": "sha256-5bZDITk65NLdOiTDIOV7fY1Jd8Cxt+xifuEaQwgBnBw=",
-      "x86_64-linux": "sha256-tjan5+WkF/PzQlFnATuEipgpuWHyE3JgNlSlUjUk3/Q="
+      "aarch64-linux": "sha256-x21aXgFRpL7aH8hGTVTekmkopSQeuCSi89BhzhFAuvk=",
+      "macos-cli-zip": "sha256-MNEtSKhKFVHJnitn1KsLzUXGEv/Cnank5wIGzfTNuik=",
+      "macos-dmg": "sha256-7uotPmyiGVcOZlZmF0jYvqEirAfWIHa9B8xhx2wMor8=",
+      "x86_64-linux": "sha256-WRofgEHDFCyr0lhJ4ncYI7qUkLb2pIWxjrhZXlw2zSs="
     },
-    "version": "0.21.0"
+    "version": "0.22.1"
   },
   "deckcraft": {
     "hashes": {
